@@ -3,7 +3,7 @@ luggage_announcements can be used to make hero images, which are full-width bann
 Here's an example of what a hero image looks like:
 https://www.biology-it.iastate.edu/luggage_doc/hero-banner-logo-row
 
-Adding a hero image is easy.
+Adding a hero image is basically as easy as adding an announcement banner.
 
 First, add a new announcement with the hero image you'd like to use. The preview on your new announcement node will be the incorrect size. No worries, it will appear how we like when we place it on the page. Double-check that your announcement is actually published.
 
